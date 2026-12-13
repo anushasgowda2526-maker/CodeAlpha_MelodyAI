@@ -1,0 +1,6 @@
+{
+  "name": "MelodyAI – AI Music Generator",
+  "description": "Create original AI-generated music by selecting genre, mood, instruments, duration, and vocal preferences powered by Google Lyria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
